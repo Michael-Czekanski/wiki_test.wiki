@@ -8,9 +8,9 @@ Backend tworzony w [django-rest-framework](https://www.django-rest-framework.org
 
 ### [Klasy](#Klasy)
 
-- [Card](#Card)
+- [Card](#card)
 
-- [Card Level](#Card-Level)
+- [Card Level](#card-level)
 
 
 ## Diagramy
