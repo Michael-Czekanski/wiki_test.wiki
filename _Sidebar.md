@@ -1,10 +1,10 @@
-# [[Home]]
+## [[Home]]
 
-# [Contributing - Współtworzenie](Contributing)
+## [Contributing - Współtworzenie](Contributing)
 
-# Dokumentacja
+## Dokumentacja
 
-### [Organizacja Projektu](Organizacja_Projektu)
-### [[API]]
-### [[Backend]]
-### [[Frontend]]
+#### [Organizacja Projektu](Organizacja_Projektu)
+#### [[API]]
+#### [[Backend]]
+#### [[Frontend]]
