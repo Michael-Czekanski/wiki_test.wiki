@@ -1,6 +1,6 @@
 # [[Home]]
 
-# [Kontrybutowanie](Kontrybutowanie(Contributing))
+# [Contributing - współtworzenie aplikacji](Contributing)
 
 # Dokumentacja
 
