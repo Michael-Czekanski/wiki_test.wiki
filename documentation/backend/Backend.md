@@ -10,6 +10,8 @@ Backend tworzony w [django-rest-framework](https://www.django-rest-framework.org
 
 ## Contributowanie do wiki
 
+Jakieś zasady co do contributowania do tej strony o backendzie.
+
 ## Diagramy
 
 ### Diagram bazy danych
@@ -23,9 +25,17 @@ img
 ```python
 
 class Card:
-  pass
+  __init__():
+    do some stuff
 
 ```
+
+- metoda: `asd()`
+
+  ```python
+  def asd():
+     print("asd")
+  ```
 
 ### CardLevel
 
