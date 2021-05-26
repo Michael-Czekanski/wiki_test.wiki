@@ -1,13 +1,5 @@
 ## [[Home]]
 
-## Jak zacząć
-
-#### Wymagania
-
-#### Instalacja
-
-#### Uruchamianie
-
 ## [Contributing - Współtworzenie](Contributing)
 
 ## Dokumentacja
