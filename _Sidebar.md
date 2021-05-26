@@ -1,4 +1,5 @@
 Sidebar
 
-- Home
-- Documentation
+- [[Home]]
+  - [[Home#contribute]]
+- [[Documentation]]
