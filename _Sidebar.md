@@ -1,6 +1,6 @@
 [[Home]]
 
-[[Instalacja i używanie]]
+[[Instalacja]]
 
 [Contributing - Wkład w rozwój](Contributing)
 
