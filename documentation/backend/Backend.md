@@ -2,17 +2,17 @@ Backend tworzony w [django-rest-framework](https://www.django-rest-framework.org
 
 ## Spis treści
 
-### [Contributowanie do wiki](#Contributowanie-do-wiki)
+- [Contributowanie do wiki](#Contributowanie-do-wiki)
 
-### [Diagramy](#Diagramy)
+- [Diagramy](#Diagramy)
 
-- [Diagram bazy danych](#diagram-bazy-danych)
+  - [Diagram bazy danych](#diagram-bazy-danych)
 
-### [Klasy](#Klasy)
+- [Klasy](#Klasy)
 
-- [Card](#card)
+  - [Card](#card)
 
-- [Card Level](#card-level)
+  - [Card Level](#card-level)
 
 ## Contributowanie do wiki
 
