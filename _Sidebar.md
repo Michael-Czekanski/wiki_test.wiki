@@ -1,8 +1,8 @@
 [[Home]]
 
-[[Instalacja]]
-
 [Contributing - Wkład w rozwój](Contributing)
+
+[[Instalacja]]
 
 Dokumentacja
 
