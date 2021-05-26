@@ -2,7 +2,7 @@
 
 [[Instalacja i używanie]]
 
-[Contributing - Współtworzenie](Contributing)
+[Contributing - Wkład w rozwój](Contributing)
 
 Dokumentacja
 
