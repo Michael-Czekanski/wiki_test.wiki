@@ -2,7 +2,7 @@ Sidebar
 
 [[Home]]
 
-[[Documentation]]
+Documentation
 - [[API]]
 - [[Backend]]
 - [[Frontend]]
