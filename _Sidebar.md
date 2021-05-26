@@ -1,5 +1,8 @@
 Sidebar
 
-- [[Home]]
-  - [[Home#contribute]]
-- [[Documentation]]
+[[Home]]
+
+[[Documentation]]
+- [[API]]
+- [[Backend]]
+- [[Frontend]]
