@@ -1,1 +1,1 @@
-Współtworzenie
+W tym miejscu znajdziesz wskazówki, jak przyczynić się do rozwoju WMI Adventure.
