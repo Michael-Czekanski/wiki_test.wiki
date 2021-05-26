@@ -1,4 +1,4 @@
-Welcome to the wiki_test wiki!
+# Witaj na wiki WMI Adventure!
 
 # About
 
