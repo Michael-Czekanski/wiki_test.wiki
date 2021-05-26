@@ -1,6 +1,8 @@
 # [[Home]]
 
-# [[Documentation]]
+# Dokumentacja
+
+# [Współtworzenie](Contributing)
 
 ### [[API]]
 ### [[Backend]]
