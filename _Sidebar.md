@@ -1,10 +1,10 @@
 Sidebar
 
-# [[Home]]
+## [[Home]]
 
 ---
 
-# Documentation
-## [[API]]
-## [[Backend]]
-## [[Frontend]]
+## Documentation
+#### [[API]]
+#### [[Backend]]
+#### [[Frontend]]
