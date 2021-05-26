@@ -4,7 +4,7 @@ Sidebar
 
 ### [[Home#About]]
 
-### (Contribute)[Home#contribute]
+### [[Home#Contribute]]
 
 ###
 
