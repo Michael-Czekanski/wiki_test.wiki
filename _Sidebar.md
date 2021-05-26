@@ -1,5 +1,7 @@
 [[Home]]
 
+[[Instalacja i używanie]]
+
 [Contributing - Współtworzenie](Contributing)
 
 Dokumentacja
