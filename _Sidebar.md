@@ -1,6 +1,6 @@
 # [[Home]]
 
-# Documentation
+# [[Documentation]]
 
 ### [[API]]
 ### [[Backend]]
