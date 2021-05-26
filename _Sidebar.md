@@ -4,6 +4,6 @@ Sidebar
 
 # Documentation
 
-#### [[API]]
-#### [[Backend]]
-#### [[Frontend]]
+### [[API]]
+### [[Backend]]
+### [[Frontend]]
