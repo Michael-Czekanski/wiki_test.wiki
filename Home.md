@@ -1,38 +1,5 @@
-# Witaj na wiki WMI Adventure!
+Witaj na wiki WMI Adventure!
 
-# About
+Znajdziesz tutaj ... 
 
-ABOUT
-
-ABOUT
-
-ABOUT
-
-ABOUT
-
-ABOUT
-
-ABOUT
-
-ABOUT
-
-ABOUT
-
-ABOUT
-
-ABOUT
-
-ABOUT
-
-ABOUT
-
-ABOUT
-
-ABOUT
-
-ABOUT
-
-
-# Contribute
-
-Contribute
+# TODO
