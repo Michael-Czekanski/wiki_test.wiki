@@ -2,6 +2,8 @@ Backend tworzony w [django-rest-framework](https://www.django-rest-framework.org
 
 ## Spis treści
 
+### [Contributowanie do wiki](#Contributowanie-do-wiki)
+
 ### [Diagramy](#Diagramy)
 
 - [Diagram bazy danych](#diagram-bazy-danych)
@@ -12,6 +14,7 @@ Backend tworzony w [django-rest-framework](https://www.django-rest-framework.org
 
 - [Card Level](#card-level)
 
+## Contributowanie do wiki
 
 ## Diagramy
 
